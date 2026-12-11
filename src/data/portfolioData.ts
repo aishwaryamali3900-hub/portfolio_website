@@ -153,6 +153,23 @@ export const PROJECTS: ProjectItem[] = [
     liveUrl: '',
   },
   {
+    id: 'library-hub',
+    title: 'Library Hub',
+    subtitle: 'BOOKVERSE – Smart Campus Library Platform',
+    category: 'Web Application',
+    technologies: ['HTML5', 'CSS3', 'JavaScript', 'LocalStorage'],
+    description: [
+      'Built a responsive campus library platform for discovering books and browsing subjects.',
+      'Provides personalized recommendations, reading progress tracking, and reading challenges.',
+      'Includes personal reading shelves, community features, and a library catalog admin dashboard.',
+    ],
+    image: '/src/assets/images/project_hackathon_1796294054069.jpg',
+    imageAlt:
+      'Abstract interconnected modules representing the Library Hub digital platform',
+    githubUrl: 'https://github.com/aishwaryamali3900-hub/lib_hub',
+    liveUrl: 'https://libraryhub-six-beta.vercel.app/',
+  },
+  {
     id: 'toll-gate',
     title: 'Automation Toll Gate System',
     category: 'Academic Project',
